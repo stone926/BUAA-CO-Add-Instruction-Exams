@@ -209,6 +209,7 @@ node tools/exercise-web/server.js
 | [P5_cmco_2020_blog](P5_cmco_2020_blog/P5_cmco_2020_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_cmco_2020_blog_题解.md](P5_cmco_2020_blog/P5_cmco_2020_blog_题解.md) |
 | [P5_jtl_2024_blog](supplemented/P5_jtl_2024_blog/P5_jtl_2024_blog.md) | P5 | 残题补全 | 博客整理 | 无 | [P5_jtl_2024_blog_题解.md](supplemented/P5_jtl_2024_blog/P5_jtl_2024_blog_题解.md) |
 | [P5_lrm_2020_blog](P5_lrm_2020_blog/P5_lrm_2020_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_lrm_2020_blog_题解.md](P5_lrm_2020_blog/P5_lrm_2020_blog_题解.md) |
+| [P5_lwdr_2026_blog](P5_lwdr_2026_blog/P5_lwdr_2026_blog.md) | P5 | 行为完整 | 题目转述 | 无 | [P5_lwdr_2026_blog_题解.md](P5_lwdr_2026_blog/P5_lwdr_2026_blog_题解.md) |
 | [P5_lwoc_2024_blog](P5_lwoc_2024_blog/P5_lwoc_2024_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_lwoc_2024_blog_题解.md](P5_lwoc_2024_blog/P5_lwoc_2024_blog_题解.md) |
 | [P5_lwso_2020_blog](supplemented/P5_lwso_2020_blog/P5_lwso_2020_blog.md) | P5 | 残题补全 | 博客整理 | 无 | [P5_lwso_2020_blog_题解.md](supplemented/P5_lwso_2020_blog/P5_lwso_2020_blog_题解.md) |
 | [P5_swc_2021_blog](P5_swc_2021_blog/P5_swc_2021_blog.md) | P5 | 行为完整 | 博客整理 | 无 | 无 |
@@ -246,7 +247,7 @@ node tools/exercise-web/server.js
 
 ## 博客与题目转述（`*_blog`）
 
-本仓库共有 96 个博客与转述条目。62 个行为完整的条目放在根目录，34 个补齐必要条件的条目作为[残题补全](supplemented/README.md)练习存放于 `supplemented/`。补全题的新增规则集中列在“补充条件”中。各题的来源与校勘记录保存在同目录的隐藏文件 `.exercise.json`。
+本仓库共有 97 个博客与转述条目。63 个行为完整的条目放在根目录，34 个补齐必要条件的条目作为[残题补全](supplemented/README.md)练习存放于 `supplemented/`。补全题的新增规则集中列在“补充条件”中。各题的来源与校勘记录保存在同目录的隐藏文件 `.exercise.json`。
 
 - 目录命名：加指令题 `P?_<指令名>_<年份>_blog`；非加指令题 `P?_<内容概述>_<年份>_blog`；年份无法确定的省略。保留 `Pre` 和来源未分清的 `P5-P6` 阶段，不强行改为单一阶段。
 - 博客及题目转述条目以题面和题解供 CPU 设计练习，未附课程组 TS 脚本或 `.class` 文件。
@@ -257,4 +258,4 @@ node tools/exercise-web/server.js
 - `P7_lww_2024_blog` 是原博主自行提出的变体，**不是2024年考题记录**；现作为残题补全练习保存，其自拟身份继续保留。
 - 管理页面可按阶段、课程题库、博客与转述或残题补全筛选，支持查看、编辑和管理题解附件。编辑状态可在根目录与 `supplemented/` 之间移动整题，脚本字段可留空。
 - P6 的 2022 年原创题（`bds`、`bezal`、`jap`、`shl`）已按课程题库收录，与同名的博客整理条目并存；编码和语义以原创题面与 `.class` 为准，博客条目保留原有出处与补全记录。
-- P6 的 2026 年题目转述包含 `mrb`、`bel` 和 `lnb`。三条指令的语义已经过确认，编码使用上述默认位域。
+- 2026 年题目转述包括 P5 的 `lwdr`，以及 P6 的 `mrb`、`bel` 和 `lnb`。指令语义均已确认，`lwdr` 的 opcode 为 `011011`。

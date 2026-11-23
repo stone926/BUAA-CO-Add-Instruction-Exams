@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P5",
+    "year": "2026",
+    "type": "题目转述",
+    "author": null,
+    "url": null,
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "来源为用户提供的 2026 年 P5 转述。用户确认 opcode 为 011011，汇编格式及访存按 lw，测试地址合法且字对齐。",
+      "目的编号按用户给出的无符号公式 ((rt + data[4:0]) mod 16) + 16 计算。用户已批准收录此规格。"
+    ],
+    "solution": [
+      "示例覆盖 5 位无符号和超过 31、目的编号上下界、取模后的等价结果及 base 与目的寄存器重合。"
+    ]
+  }
+}
