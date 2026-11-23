@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P6",
+    "year": "2026",
+    "type": "题目转述",
+    "author": null,
+    "url": null,
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "题目由用户在本次会话中转述并确认发布。用户确认汇编格式、32 位循环左移、完整有符号乘积、逐字节位反转、通用寄存器与乘除部件各自的时序，以及操作数重合和零号寄存器的处理。",
+      "原题的 opcode、funct 和其余未知位未提供，采用仓库约定的默认寄存器字段位置与 x 占位。"
+    ],
+    "solution": [
+      "题解以本次会话确认的指令规则为依据。Start、Busy 的起止规则参照本地课程教程 P6/P6-2.md，将 mult 的五个周期调整为本指令要求的六个周期。"
+    ]
+  }
+}

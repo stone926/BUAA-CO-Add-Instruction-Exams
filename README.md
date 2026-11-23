@@ -217,6 +217,7 @@ node tools/exercise-web/server.js
 | [P6_L2_bezal_2022](P6_L2_bezal_2022/P6_L2_bezal_2022.md) | P6 | 行为完整 | 课程题库 | [bezal.ts](P6_L2_bezal_2022/bezal.ts) | [bezal.class](P6_L2_bezal_2022/bezal.class) |
 | [P6_L4_jap_2022](P6_L4_jap_2022/P6_L4_jap_2022.md) | P6 | 行为完整 | 课程题库 | [jap.ts](P6_L4_jap_2022/jap.ts) | [jap.class](P6_L4_jap_2022/jap.class) |
 | [P6_bds_2021_blog](supplemented/P6_bds_2021_blog/P6_bds_2021_blog.md) | P6 | 残题补全 | 博客整理 | 无 | [P6_bds_2021_blog_题解.md](supplemented/P6_bds_2021_blog/P6_bds_2021_blog_题解.md) |
+| [P6_bel_2026_blog](P6_bel_2026_blog/P6_bel_2026_blog.md) | P6 | 行为完整 | 题目转述 | 无 | [P6_bel_2026_blog_题解.md](P6_bel_2026_blog/P6_bel_2026_blog_题解.md) |
 | [P6_bezal_2021_blog](P6_bezal_2021_blog/P6_bezal_2021_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_bezal_2021_blog_题解.md](P6_bezal_2021_blog/P6_bezal_2021_blog_题解.md) |
 | [P6_bgezalr_2020_blog](P6_bgezalr_2020_blog/P6_bgezalr_2020_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_bgezalr_2020_blog_题解.md](P6_bgezalr_2020_blog/P6_bgezalr_2020_blog_题解.md) |
 | [P6_btd_2024_blog](P6_btd_2024_blog/P6_btd_2024_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_btd_2024_blog_题解.md](P6_btd_2024_blog/P6_btd_2024_blog_题解.md) |
@@ -224,11 +225,13 @@ node tools/exercise-web/server.js
 | [P6_fmultu_2024_blog](P6_fmultu_2024_blog/P6_fmultu_2024_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_fmultu_2024_blog_题解.md](P6_fmultu_2024_blog/P6_fmultu_2024_blog_题解.md) |
 | [P6_jmv_2024_blog](P6_jmv_2024_blog/P6_jmv_2024_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_jmv_2024_blog_题解.md](P6_jmv_2024_blog/P6_jmv_2024_blog_题解.md) |
 | [P6_lhs_2020_blog](P6_lhs_2020_blog/P6_lhs_2020_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_lhs_2020_blog_题解.md](P6_lhs_2020_blog/P6_lhs_2020_blog_题解.md) |
+| [P6_lnb_2026_blog](P6_lnb_2026_blog/P6_lnb_2026_blog.md) | P6 | 行为完整 | 题目转述 | 无 | [P6_lnb_2026_blog_题解.md](P6_lnb_2026_blog/P6_lnb_2026_blog_题解.md) |
 | [P6_lpx_2024_blog](supplemented/P6_lpx_2024_blog/P6_lpx_2024_blog.md) | P6 | 残题补全 | 博客整理 | 无 | [P6_lpx_2024_blog_题解.md](supplemented/P6_lpx_2024_blog/P6_lpx_2024_blog_题解.md) |
 | [P6_lwc_2024_blog](P6_lwc_2024_blog/P6_lwc_2024_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_lwc_2024_blog_题解.md](P6_lwc_2024_blog/P6_lwc_2024_blog_题解.md) |
 | [P6_lwm_2024_blog](P6_lwm_2024_blog/P6_lwm_2024_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_lwm_2024_blog_题解.md](P6_lwm_2024_blog/P6_lwm_2024_blog_题解.md) |
 | [P6_lwmx_2021_blog](P6_lwmx_2021_blog/P6_lwmx_2021_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_lwmx_2021_blog_题解.md](P6_lwmx_2021_blog/P6_lwmx_2021_blog_题解.md) |
 | [P6_lwz_2024_blog](supplemented/P6_lwz_2024_blog/P6_lwz_2024_blog.md) | P6 | 残题补全 | 博客整理 | 无 | [P6_lwz_2024_blog_题解.md](supplemented/P6_lwz_2024_blog/P6_lwz_2024_blog_题解.md) |
+| [P6_mrb_2026_blog](P6_mrb_2026_blog/P6_mrb_2026_blog.md) | P6 | 行为完整 | 题目转述 | 无 | [P6_mrb_2026_blog_题解.md](P6_mrb_2026_blog/P6_mrb_2026_blog_题解.md) |
 | [P6_msub_2020_blog](P6_msub_2020_blog/P6_msub_2020_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_msub_2020_blog_题解.md](P6_msub_2020_blog/P6_msub_2020_blog_题解.md) |
 | [P6_sbc_2024_blog](P6_sbc_2024_blog/P6_sbc_2024_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_sbc_2024_blog_题解.md](P6_sbc_2024_blog/P6_sbc_2024_blog_题解.md) |
 | [P6_shl_2022_blog](P6_shl_2022_blog/P6_shl_2022_blog.md) | P6 | 行为完整 | 博客整理 | 无 | [P6_shl_2022_blog_题解.md](P6_shl_2022_blog/P6_shl_2022_blog_题解.md) |
@@ -241,16 +244,17 @@ node tools/exercise-web/server.js
 | [P7_withdraw_2024_blog](supplemented/P7_withdraw_2024_blog/P7_withdraw_2024_blog.md) | P7 | 残题补全 | 博客整理 | 无 | [P7_withdraw_2024_blog_题解.md](supplemented/P7_withdraw_2024_blog/P7_withdraw_2024_blog_题解.md) |
 
 
-## 博客来源题目（`*_blog`）
+## 博客与题目转述（`*_blog`）
 
-本仓库共有93个博客条目：59个原本行为完整的条目放在根目录，另34个条目已补齐必要条件，作为[残题补全](supplemented/README.md)练习存放于 `supplemented/`。补全题的新增规则集中列在“补充条件”中，题解与规则同步；来源、校勘及原始资料记录存放于各目录的隐藏文件 `.exercise.json`。
+本仓库共有 96 个博客与转述条目。62 个行为完整的条目放在根目录，34 个补齐必要条件的条目作为[残题补全](supplemented/README.md)练习存放于 `supplemented/`。补全题的新增规则集中列在“补充条件”中。各题的来源与校勘记录保存在同目录的隐藏文件 `.exercise.json`。
 
 - 目录命名：加指令题 `P?_<指令名>_<年份>_blog`；非加指令题 `P?_<内容概述>_<年份>_blog`；年份无法确定的省略。保留 `Pre` 和来源未分清的 `P5-P6` 阶段，不强行改为单一阶段。
-- **不提供 TS 脚本与 `.class` 附件**：博客只留下题面/回忆，没有课程组原始附件；请按题面自行设计 CPU 改动。
+- 博客及题目转述条目以题面和题解供 CPU 设计练习，未附课程组 TS 脚本或 `.class` 文件。
 - 同一题的题解另存为同目录 `<目录名>_题解.md`（有则存在）。
 - 编码图中的操作数默认采用 rs=`25..21`、rt=`20..16`、rd=`15..11`、立即数=`15..0`；未知 opcode/funct 及其他未知位以等宽 `x` 表示，已知字段和固定位保留。操作记号按 MIPS Vol. II 及非 blog 官方题统一，见[题面编辑规范](.agents/docs/blog-statement-style.md)。
 - 原来用功能描述命名的指令改用助记符，例如 `bcl`、`movp`、`bnvl`；目录、题面、题解和格式同步。名称及释义见[命名表](.agents/docs/residual-completion.md#新助记符)。
 - “残题补全”表示在原有片段上补充练习规则，区别于直接整理的完整博客题；新增条件及补全日期另存于 `.exercise.json.completion`。
 - `P7_lww_2024_blog` 是原博主自行提出的变体，**不是2024年考题记录**；现作为残题补全练习保存，其自拟身份继续保留。
-- 管理页面可按阶段、课程题库、原完整博客题或残题补全筛选，支持查看、编辑和管理题解附件。编辑状态可在根目录与 `supplemented/` 之间移动整题，脚本字段可留空。
+- 管理页面可按阶段、课程题库、博客与转述或残题补全筛选，支持查看、编辑和管理题解附件。编辑状态可在根目录与 `supplemented/` 之间移动整题，脚本字段可留空。
 - P6 的 2022 年原创题（`bds`、`bezal`、`jap`、`shl`）已按课程题库收录，与同名的博客整理条目并存；编码和语义以原创题面与 `.class` 为准，博客条目保留原有出处与补全记录。
+- P6 的 2026 年题目转述包含 `mrb`、`bel` 和 `lnb`。三条指令的语义已经过确认，编码使用上述默认位域。

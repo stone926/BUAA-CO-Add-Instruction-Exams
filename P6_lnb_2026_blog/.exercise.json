@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P6",
+    "year": "2026",
+    "type": "题目转述",
+    "author": null,
+    "url": null,
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "来源为用户提供的 2026 年 P6 转述。用户确认 offset 同 lw、测试地址合法且字对齐、字节从低位编号以及目标编号为无符号的 rt + idx。",
+      "用户批准使用无符号字节的数学绝对差，按较大值减较小值实现，平局取较小字节编号。未提供固定位编码。"
+    ],
+    "solution": [
+      "示例覆盖绝对差回绕、平局、rt + idx 的边界和 GPR[0]。"
+    ]
+  }
+}

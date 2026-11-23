@@ -70,13 +70,16 @@ test('列表与详情区分原完整博客题和残题补全，补全自拟资�
   const original = { id: 'P5_原完整_blog', stage: 'P5', status: 'complete', source: { kind: 'blog', author: '原作者' }, files: [] };
   const supplemented = { id: 'P5_补全_blog', stage: 'P5', status: 'supplemented', source: { kind: 'blog', author: '补全作者', provenance: 'recollection' }, files: [] };
   const proposal = { ...supplemented, id: 'P5_lww_blog', source: { ...supplemented.source, provenance: 'proposal' } };
-  ui.state.exercises = [original, supplemented, proposal];
+  const recalled = { ...original, id: 'P6_lnb_2026_blog', stage: 'P6', source: { kind: 'blog', type: '题目转述', year: '2026' } };
+  ui.state.exercises = [original, supplemented, proposal, recalled];
   ui.renderList();
   const rows = ui.el.list.innerHTML.split('<li data-id=').slice(1);
   assert.doesNotMatch(rows[0], /残题补全/);
   assert.match(rows[1], /残题补全/);
   assert.match(rows[2], /残题补全/);
   assert.match(rows[2], /博主自拟资料（非考题）/);
+  assert.match(rows[3], /题目转述/);
+  assert.doesNotMatch(rows[3], /博客|往届记录|残题补全/);
   ui.state.detail = original;
   ui.renderDetail();
   assert.match(ui.el.detail.innerHTML, /行为完整 · 博客整理/);
@@ -88,15 +91,19 @@ test('列表与详情区分原完整博客题和残题补全，补全自拟资�
     assert.doesNotMatch(ui.el.detail.innerHTML, /行为残缺|关键行为未还原|残缺参考资料/);
   }
   assert.match(ui.el.detail.innerHTML, /博主自拟资料 · 非考题/);
+  ui.state.detail = recalled;
+  ui.renderDetail();
+  assert.match(ui.el.detail.innerHTML, /类型 <b>题目转述<\/b>/);
+  assert.doesNotMatch(ui.el.detail.innerHTML, /博客整理|来源博客|原题链接/);
   ui.state.filters.category = 'blog';
-  assert.deepEqual(Array.from(ui.visibleExercises(), row => row.id), [original.id]);
+  assert.deepEqual(Array.from(ui.visibleExercises(), row => row.id), [original.id, recalled.id]);
   ui.state.filters.category = 'supplemented';
   assert.deepEqual(Array.from(ui.visibleExercises(), row => row.id), [supplemented.id, proposal.id]);
   ui.state.filters.category = '';
   ui.state.filters.search = '残题补全';
   assert.deepEqual(Array.from(ui.visibleExercises(), row => row.id), [supplemented.id, proposal.id]);
   const page = fs.readFileSync(path.join(webRoot, 'public', 'index.html'), 'utf8');
-  assert.match(page, /value="blog">博客题（原完整题）/);
+  assert.match(page, /value="blog">博客与转述/);
   assert.match(page, /value="supplemented">残题补全（已补齐解题条件）/);
 });
 

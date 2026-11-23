@@ -25,8 +25,13 @@ function tableRow(exercise) {
   const script = exercise.scriptFile
     ? `[${exercise.scriptFile}](${base}/${exercise.scriptFile})`
     : '无';
-  const proposal = exercise.source?.provenance === 'proposal';
-  return `| ${statement} | ${exercise.stage} | ${exercise.status === 'supplemented' ? '残题补全' : '行为完整'} | ${proposal ? '博主自拟资料（非考题）' : exercise.source?.kind === 'blog' ? '博客整理' : '课程题库'} | ${script} | ${attachmentCell(exercise)} |`;
+  const source = exercise.source;
+  let sourceLabel = '课程题库';
+  if (source?.kind === 'blog') {
+    if (source.provenance === 'proposal') sourceLabel = '博主自拟资料（非考题）';
+    else sourceLabel = source.type === '题目转述' ? '题目转述' : '博客整理';
+  }
+  return `| ${statement} | ${exercise.stage} | ${exercise.status === 'supplemented' ? '残题补全' : '行为完整'} | ${sourceLabel} | ${script} | ${attachmentCell(exercise)} |`;
 }
 
 function buildTable(exercises) {

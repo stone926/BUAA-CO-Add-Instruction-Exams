@@ -141,12 +141,17 @@ function renderList() {
   el.list.innerHTML = items.map((item) => {
     const active = item.id === state.selectedId ? ' active' : '';
     const script = item.scriptFile ? `<code>${escapeHtml(item.scriptFile)}</code>` : '无脚本';
-    const source = item.source?.kind === 'blog' ? `${item.source.provenance === 'proposal' ? '博主自拟资料（非考题）' : '博客'} · ${item.source.author || '往届记录'}` : item.source && item.source.problemId
-      ? `#${item.source.problemId}${item.source.pieId ? ` · Pie ${item.source.pieId}` : ''}`
-      : '无原题编号';
+    const source = item.source;
+    let sourceLabel = '无原题编号';
+    if (source?.kind === 'blog') {
+      const label = source.provenance === 'proposal' ? '博主自拟资料（非考题）' : '博客';
+      sourceLabel = source.type === '题目转述' ? '题目转述' : `${label} · ${source.author || '往届记录'}`;
+    } else if (source?.problemId) {
+      sourceLabel = `#${source.problemId}${source.pieId ? ` · Pie ${source.pieId}` : ''}`;
+    }
     return `<li data-id="${escapeHtml(item.id)}" class="${active.trim()}">
       <div class="item-title"><span class="stage ${escapeHtml(item.stage)}">${escapeHtml(item.stage)}</span>${escapeHtml(item.id)}</div>
-      <div class="item-meta"><span>${script}</span><span>${escapeHtml(source)}${item.status === 'supplemented' ? ' · 残题补全' : ''}</span></div>
+      <div class="item-meta"><span>${script}</span><span>${escapeHtml(sourceLabel)}${item.status === 'supplemented' ? ' · 残题补全' : ''}</span></div>
     </li>`;
   }).join('');
 }
@@ -155,6 +160,7 @@ function renderList() {
 
 function sourceBlock(source) {
   const isBlog = source?.kind === 'blog';
+  if (isBlog && source.type === '题目转述' && !source.url) return '';
   if (!source || !/^https?:\/\//i.test(source.url || '')) {
     return `<span class="source-link disabled">
       <strong>${isBlog ? '来源博客' : '原题链接'}</strong>
@@ -221,7 +227,7 @@ function renderDetail() {
   const source = item.source || {};
   const chips = [
     `<span class="chip"><b>${escapeHtml(item.stage)}</b></span>`,
-    `<span class="chip">${item.status === 'supplemented' ? '残题补全' : '行为完整'}${source.kind === 'blog' ? ' · 博客整理' : ''}</span>`,
+    `<span class="chip">${item.status === 'supplemented' ? '残题补全' : '行为完整'}${source.kind === 'blog' && source.type !== '题目转述' ? ' · 博客整理' : ''}</span>`,
     item.scriptFile ? `<span class="chip">脚本 <b>${escapeHtml(item.scriptFile)}</b></span>` : '<span class="chip">无脚本</span>',
     `<span class="chip">文件 <b>${item.files ? item.files.length : 0}</b></span>`,
     `<span class="chip">更新 <b>${escapeHtml((item.modified || '').slice(0, 10))}</b></span>`,
