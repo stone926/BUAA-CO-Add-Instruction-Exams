@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P5",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t3-3",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "博客的有效地址式将 base 直接写作加数。用户确认按 lw 解释，故使用旧 GPR[base] 和 16 位有符号字节偏移，保留博客规定的低两位清零读整字。",
+      "保留博客编码中的 idx 和按 32 取模求动态目的编号的公式。该条目独立于 P5_lwdr_2026_blog，后者的目的编号固定在 16 至 31。博客未给 opcode 和原始汇编格式。",
+      "练习的访存范围采用课程合法输入约定，对齐后的读地址在数据存储器内。"
+    ],
+    "solution": [
+      "示例覆盖负字节偏移、未对齐有效地址、清除异或结果最低位、目的编号回绕和为零、目的寄存器与 base 重合。"
+    ]
+  }
+}

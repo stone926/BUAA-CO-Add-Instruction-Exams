@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P4",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t2-2",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "按归档约定标示 rs、imm16 位域。回忆未给出 opcode、20..16 位取值或官方汇编格式。",
+      "分支和链接采用同一条指令的 PC + 4，依据 P4 单周期约定无延迟槽。选中字节后拼接两个零再符号扩展，与回忆中的先扩展后移动两位等价。"
+    ],
+    "solution": [
+      "题面实例和题解中的边界测试用例为本次编写。"
+    ]
+  }
+}

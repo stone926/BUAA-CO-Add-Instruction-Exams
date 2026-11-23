@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P2",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t3",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "参数顺序、从 0 开始的余数分组、组内顺序与最少删除次数之和，均依据 T3 参考 C 程序。按参考 C 的循环，只处理实际输入的 n 个元素。n = 0 时总和为 0，k 大于 n 时空组不贡献答案。参考 C 使用 MAX_N = 30 分配数组和动态规划表，该常量只反映所载实现，原题规模上限未保存。",
+      "样例为整理时构造。样例输入每行一值，可直接用于 MARS 的整数读入系统调用。"
+    ],
+    "solution": [
+      "题解以参考 C 程序的输入与数学结果为准。组内使用区间动态规划，跳过空组不影响总和。"
+    ]
+  }
+}

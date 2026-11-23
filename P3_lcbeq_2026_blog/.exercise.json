@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P3",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t2-1",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "用户确认同一个有符号 imm16 × 4 位移同时用于 GPR[rs] 基址的整字访存和 PC + 4 基址的条件分支。offset 沿用博客的字段名。",
+      "按题库规范列出 rs、rt 与 offset 的默认位域，保留未知 opcode 为 x，省略未记录的汇编格式。按 P3 约定采用字对齐合法 DM 访问和无分支延迟槽。"
+    ],
+    "solution": [
+      "题解和样例为本题库编写，覆盖正、负和零偏移，以及只在高位有差别的整字比较。"
+    ]
+  }
+}

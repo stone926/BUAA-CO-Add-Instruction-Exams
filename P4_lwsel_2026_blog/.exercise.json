@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P4",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t3-2",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "按归档约定标示 rs、rt、imm 位域。回忆未给出 opcode 或官方汇编格式。",
+      "回忆的操作明确用符号扩展后的立即数直接形成地址，并清零地址低两位。整理时将练习输入限制在对齐后可访问数据存储器的地址内，回忆未描述范围外行为。"
+    ],
+    "solution": [
+      "题面实例为本次编写，用两处字地址分别验证两个写回字段。"
+    ]
+  }
+}

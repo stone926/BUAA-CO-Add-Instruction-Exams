@@ -6,15 +6,16 @@
     "project": "P6",
     "year": "2026",
     "type": "题目转述",
-    "author": null,
-    "url": null,
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t3-4",
     "problemId": null,
     "pieId": null
   },
   "editorial": {
     "statement": [
       "来源为用户提供的 2026 年 P6 转述。用户确认 offset 同 lw、测试地址合法且字对齐、字节从低位编号以及目标编号为无符号的 rt + idx。",
-      "用户批准使用无符号字节的数学绝对差，按较大值减较小值实现，平局取较小字节编号。未提供固定位编码。"
+      "用户批准使用无符号字节的数学绝对差，按较大值减较小值实现，平局取较小字节编号。未提供固定位编码。",
+      "补录 redproblemdog 的博客转述作为对照。博客汇编写法和地址式对基址操作数的记载不一致，且目的编号使用 GPR[rt] 的内容。用户决定保留已确认的 lnb base, rt, offset 及 rt 字段编号加 idx 的规则。"
     ],
     "solution": [
       "示例覆盖绝对差回绕、平局、rt + idx 的边界和 GPR[0]。"

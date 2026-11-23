@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P2",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t1",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "输入顺序、正维度适用域及单整数输出依据 T1 汇编的读入和遍历循环。每格取 0 或 1，内外陆水边界均计入。来源汇编为网格预留 2000 字节，按 4 字节一格可容纳 500 格。该容量只反映所载实现，原题维度上限未保存。",
+      "样例为整理时构造。样例输入每行一值，可直接用于 MARS 的整数读入系统调用。"
+    ],
+    "solution": [
+      "题解采用逐格抵消左、上共用边的做法，按行读入即可计算。来源汇编存储整张网格，并逐格检查四个方向。"
+    ]
+  }
+}

@@ -145,18 +145,24 @@ node tools/exercise-web/server.js
 | [P1_逐位统计不同_2024_blog](P1_逐位统计不同_2024_blog/P1_逐位统计不同_2024_blog.md) | P1 | 行为完整 | 博客整理 | 无 | [P1_逐位统计不同_2024_blog_题解.md](P1_逐位统计不同_2024_blog/P1_逐位统计不同_2024_blog_题解.md) |
 | [P1_键值对个数_2024_blog](supplemented/P1_键值对个数_2024_blog/P1_键值对个数_2024_blog.md) | P1 | 残题补全 | 博客整理 | 无 | [P1_键值对个数_2024_blog_题解.md](supplemented/P1_键值对个数_2024_blog/P1_键值对个数_2024_blog_题解.md) |
 | [P2_三道汇编题_2020_blog](supplemented/P2_三道汇编题_2020_blog/P2_三道汇编题_2020_blog.md) | P2 | 残题补全 | 博客整理 | 无 | [P2_三道汇编题_2020_blog_题解.md](supplemented/P2_三道汇编题_2020_blog/P2_三道汇编题_2020_blog_题解.md) |
+| [P2_分组回文最少删除_2026_blog](P2_分组回文最少删除_2026_blog/P2_分组回文最少删除_2026_blog.md) | P2 | 行为完整 | 博客整理 | 无 | [P2_分组回文最少删除_2026_blog_题解.md](P2_分组回文最少删除_2026_blog/P2_分组回文最少删除_2026_blog_题解.md) |
 | [P2_删数使剩余最大_2021_blog](P2_删数使剩余最大_2021_blog/P2_删数使剩余最大_2021_blog.md) | P2 | 行为完整 | 博客整理 | 无 | [P2_删数使剩余最大_2021_blog_题解.md](P2_删数使剩余最大_2021_blog/P2_删数使剩余最大_2021_blog_题解.md) |
 | [P2_双关键字排序_2021_blog](supplemented/P2_双关键字排序_2021_blog/P2_双关键字排序_2021_blog.md) | P2 | 残题补全 | 博客整理 | 无 | [P2_双关键字排序_2021_blog_题解.md](supplemented/P2_双关键字排序_2021_blog/P2_双关键字排序_2021_blog_题解.md) |
 | [P2_合并有序数组_2023_blog](P2_合并有序数组_2023_blog/P2_合并有序数组_2023_blog.md) | P2 | 行为完整 | 博客整理 | 无 | [P2_合并有序数组_2023_blog_题解.md](P2_合并有序数组_2023_blog/P2_合并有序数组_2023_blog_题解.md) |
 | [P2_拆分数字_2021_blog](supplemented/P2_拆分数字_2021_blog/P2_拆分数字_2021_blog.md) | P2 | 残题补全 | 博客整理 | 无 | [P2_拆分数字_2021_blog_题解.md](supplemented/P2_拆分数字_2021_blog/P2_拆分数字_2021_blog_题解.md) |
 | [P2_消除游戏_2023_blog](P2_消除游戏_2023_blog/P2_消除游戏_2023_blog.md) | P2 | 行为完整 | 博客整理 | 无 | [P2_消除游戏_2023_blog_题解.md](P2_消除游戏_2023_blog/P2_消除游戏_2023_blog_题解.md) |
+| [P2_由前序中序求后序_2026_blog](P2_由前序中序求后序_2026_blog/P2_由前序中序求后序_2026_blog.md) | P2 | 行为完整 | 博客整理 | 无 | [P2_由前序中序求后序_2026_blog_题解.md](P2_由前序中序求后序_2026_blog/P2_由前序中序求后序_2026_blog_题解.md) |
+| [P2_陆地总周长_2026_blog](P2_陆地总周长_2026_blog/P2_陆地总周长_2026_blog.md) | P2 | 行为完整 | 博客整理 | 无 | [P2_陆地总周长_2026_blog_题解.md](P2_陆地总周长_2026_blog/P2_陆地总周长_2026_blog_题解.md) |
 | [P3_L10_addm_2023](P3_L10_addm_2023/P3_L10_addm_2023.md) | P3 | 行为完整 | 课程题库 | [addm.ts](P3_L10_addm_2023/addm.ts) | [addm.class](P3_L10_addm_2023/addm.class) |
 | [P3_L12_lsh_2023](P3_L12_lsh_2023/P3_L12_lsh_2023.md) | P3 | 行为完整 | 课程题库 | [lsh.ts](P3_L12_lsh_2023/lsh.ts) | [lsh.class](P3_L12_lsh_2023/lsh.class) |
 | [P3_L15_bomez_2023](P3_L15_bomez_2023/P3_L15_bomez_2023.md) | P3 | 行为完整 | 课程题库 | [bomez.ts](P3_L15_bomez_2023/bomez.ts) | [bomez.class](P3_L15_bomez_2023/bomez.class) |
 | [P3_L16_lboez_2023](P3_L16_lboez_2023/P3_L16_lboez_2023.md) | P3 | 行为完整 | 课程题库 | [lboez.ts](P3_L16_lboez_2023/lboez.ts) | [lboez.class](P3_L16_lboez_2023/lboez.class) |
 | [P3_balr_2020_blog](P3_balr_2020_blog/P3_balr_2020_blog.md) | P3 | 行为完整 | 博客整理 | 无 | [P3_balr_2020_blog_题解.md](P3_balr_2020_blog/P3_balr_2020_blog_题解.md) |
 | [P3_bgc_2024_blog](supplemented/P3_bgc_2024_blog/P3_bgc_2024_blog.md) | P3 | 残题补全 | 博客整理 | 无 | [P3_bgc_2024_blog_题解.md](supplemented/P3_bgc_2024_blog/P3_bgc_2024_blog_题解.md) |
+| [P3_hdist_2026_blog](P3_hdist_2026_blog/P3_hdist_2026_blog.md) | P3 | 行为完整 | 博客整理 | 无 | [P3_hdist_2026_blog_题解.md](P3_hdist_2026_blog/P3_hdist_2026_blog_题解.md) |
 | [P3_lbi_2020_blog](P3_lbi_2020_blog/P3_lbi_2020_blog.md) | P3 | 行为完整 | 博客整理 | 无 | [P3_lbi_2020_blog_题解.md](P3_lbi_2020_blog/P3_lbi_2020_blog_题解.md) |
+| [P3_lcbeq_2026_blog](P3_lcbeq_2026_blog/P3_lcbeq_2026_blog.md) | P3 | 行为完整 | 博客整理 | 无 | [P3_lcbeq_2026_blog_题解.md](P3_lcbeq_2026_blog/P3_lcbeq_2026_blog_题解.md) |
+| [P3_lwbr_2026_blog](P3_lwbr_2026_blog/P3_lwbr_2026_blog.md) | P3 | 行为完整 | 博客整理 | 无 | [P3_lwbr_2026_blog_题解.md](P3_lwbr_2026_blog/P3_lwbr_2026_blog_题解.md) |
 | [P3_wsbh_2020_blog](P3_wsbh_2020_blog/P3_wsbh_2020_blog.md) | P3 | 行为完整 | 博客整理 | 无 | [P3_wsbh_2020_blog_题解.md](P3_wsbh_2020_blog/P3_wsbh_2020_blog_题解.md) |
 | [P4_L1_RLB_2022](P4_L1_RLB_2022/P4_L1_RLB_2022.md) | P4 | 行为完整 | 课程题库 | [rlb.ts](P4_L1_RLB_2022/rlb.ts) | [rlb.class](P4_L1_RLB_2022/rlb.class) |
 | [P4_L2_BOMEZ_2022](P4_L2_BOMEZ_2022/P4_L2_BOMEZ_2022.md) | P4 | 行为完整 | 课程题库 | [bomez.ts](P4_L2_BOMEZ_2022/bomez.ts) | [bomez.class](P4_L2_BOMEZ_2022/bomez.class) |
@@ -172,10 +178,13 @@ node tools/exercise-web/server.js
 | [P4_L9_ras_2023](P4_L9_ras_2023/P4_L9_ras_2023.md) | P4 | 行为完整 | 课程题库 | [ras.ts](P4_L9_ras_2023/ras.ts) | [ras.class](P4_L9_ras_2023/ras.class) |
 | [P4_L10_pcadd_2023](P4_L10_pcadd_2023/P4_L10_pcadd_2023.md) | P4 | 行为完整 | 课程题库 | [pcadd.ts](P4_L10_pcadd_2023/pcadd.ts) | [pcadd.class](P4_L10_pcadd_2023/pcadd.class) |
 | [P4_ES_2024_blog](P4_ES_2024_blog/P4_ES_2024_blog.md) | P4 | 行为完整 | 博客整理 | 无 | [P4_ES_2024_blog_题解.md](P4_ES_2024_blog/P4_ES_2024_blog_题解.md) |
+| [P4_blezal_2026_blog](P4_blezal_2026_blog/P4_blezal_2026_blog.md) | P4 | 行为完整 | 博客整理 | 无 | [P4_blezal_2026_blog_题解.md](P4_blezal_2026_blog/P4_blezal_2026_blog_题解.md) |
 | [P4_bsoal_2020_blog](P4_bsoal_2020_blog/P4_bsoal_2020_blog.md) | P4 | 行为完整 | 博客整理 | 无 | [P4_bsoal_2020_blog_题解.md](P4_bsoal_2020_blog/P4_bsoal_2020_blog_题解.md) |
 | [P4_cptl_2024_blog](supplemented/P4_cptl_2024_blog/P4_cptl_2024_blog.md) | P4 | 残题补全 | 博客整理 | 无 | [P4_cptl_2024_blog_题解.md](supplemented/P4_cptl_2024_blog/P4_cptl_2024_blog_题解.md) |
 | [P4_eam_2024_blog](supplemented/P4_eam_2024_blog/P4_eam_2024_blog.md) | P4 | 残题补全 | 博客整理 | 无 | [P4_eam_2024_blog_题解.md](supplemented/P4_eam_2024_blog/P4_eam_2024_blog_题解.md) |
 | [P4_ibs_2024_blog](supplemented/P4_ibs_2024_blog/P4_ibs_2024_blog.md) | P4 | 残题补全 | 博客整理 | 无 | [P4_ibs_2024_blog_题解.md](supplemented/P4_ibs_2024_blog/P4_ibs_2024_blog_题解.md) |
+| [P4_lwsel_2026_blog](P4_lwsel_2026_blog/P4_lwsel_2026_blog.md) | P4 | 行为完整 | 博客整理 | 无 | [P4_lwsel_2026_blog_题解.md](P4_lwsel_2026_blog/P4_lwsel_2026_blog_题解.md) |
+| [P4_nibsrt_2026_blog](P4_nibsrt_2026_blog/P4_nibsrt_2026_blog.md) | P4 | 行为完整 | 博客整理 | 无 | [P4_nibsrt_2026_blog_题解.md](P4_nibsrt_2026_blog/P4_nibsrt_2026_blog_题解.md) |
 | [P4_olw_2024_blog](supplemented/P4_olw_2024_blog/P4_olw_2024_blog.md) | P4 | 残题补全 | 博客整理 | 无 | [P4_olw_2024_blog_题解.md](supplemented/P4_olw_2024_blog/P4_olw_2024_blog_题解.md) |
 | [P4_swmm_2024_blog](P4_swmm_2024_blog/P4_swmm_2024_blog.md) | P4 | 行为完整 | 博客整理 | 无 | [P4_swmm_2024_blog_题解.md](P4_swmm_2024_blog/P4_swmm_2024_blog_题解.md) |
 | [P4_swrr_2020_blog](P4_swrr_2020_blog/P4_swrr_2020_blog.md) | P4 | 行为完整 | 博客整理 | 无 | [P4_swrr_2020_blog_题解.md](P4_swrr_2020_blog/P4_swrr_2020_blog_题解.md) |
@@ -202,6 +211,7 @@ node tools/exercise-web/server.js
 | [P5_addoi_2024_blog](supplemented/P5_addoi_2024_blog/P5_addoi_2024_blog.md) | P5 | 残题补全 | 博客整理 | 无 | [P5_addoi_2024_blog_题解.md](supplemented/P5_addoi_2024_blog/P5_addoi_2024_blog_题解.md) |
 | [P5_ae_2024_blog](P5_ae_2024_blog/P5_ae_2024_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_ae_2024_blog_题解.md](P5_ae_2024_blog/P5_ae_2024_blog_题解.md) |
 | [P5_bcl_blog](supplemented/P5_bcl_blog/P5_bcl_blog.md) | P5 | 残题补全 | 博客整理 | 无 | [P5_bcl_blog_题解.md](supplemented/P5_bcl_blog/P5_bcl_blog_题解.md) |
+| [P5_bgeal_2026_blog](P5_bgeal_2026_blog/P5_bgeal_2026_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_bgeal_2026_blog_题解.md](P5_bgeal_2026_blog/P5_bgeal_2026_blog_题解.md) |
 | [P5_bgezall_2020_blog](P5_bgezall_2020_blog/P5_bgezall_2020_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_bgezall_2020_blog_题解.md](P5_bgezall_2020_blog/P5_bgezall_2020_blog_题解.md) |
 | [P5_blezalc_2020_blog](P5_blezalc_2020_blog/P5_blezalc_2020_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_blezalc_2020_blog_题解.md](P5_blezalc_2020_blog/P5_blezalc_2020_blog_题解.md) |
 | [P5_bmoal_2024_blog](P5_bmoal_2024_blog/P5_bmoal_2024_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_bmoal_2024_blog_题解.md](P5_bmoal_2024_blog/P5_bmoal_2024_blog_题解.md) |
@@ -210,8 +220,10 @@ node tools/exercise-web/server.js
 | [P5_jtl_2024_blog](supplemented/P5_jtl_2024_blog/P5_jtl_2024_blog.md) | P5 | 残题补全 | 博客整理 | 无 | [P5_jtl_2024_blog_题解.md](supplemented/P5_jtl_2024_blog/P5_jtl_2024_blog_题解.md) |
 | [P5_lrm_2020_blog](P5_lrm_2020_blog/P5_lrm_2020_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_lrm_2020_blog_题解.md](P5_lrm_2020_blog/P5_lrm_2020_blog_题解.md) |
 | [P5_lwdr_2026_blog](P5_lwdr_2026_blog/P5_lwdr_2026_blog.md) | P5 | 行为完整 | 题目转述 | 无 | [P5_lwdr_2026_blog_题解.md](P5_lwdr_2026_blog/P5_lwdr_2026_blog_题解.md) |
+| [P5_lwdx_2026_blog](P5_lwdx_2026_blog/P5_lwdx_2026_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_lwdx_2026_blog_题解.md](P5_lwdx_2026_blog/P5_lwdx_2026_blog_题解.md) |
 | [P5_lwoc_2024_blog](P5_lwoc_2024_blog/P5_lwoc_2024_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_lwoc_2024_blog_题解.md](P5_lwoc_2024_blog/P5_lwoc_2024_blog_题解.md) |
 | [P5_lwso_2020_blog](supplemented/P5_lwso_2020_blog/P5_lwso_2020_blog.md) | P5 | 残题补全 | 博客整理 | 无 | [P5_lwso_2020_blog_题解.md](supplemented/P5_lwso_2020_blog/P5_lwso_2020_blog_题解.md) |
+| [P5_revclz_2026_blog](P5_revclz_2026_blog/P5_revclz_2026_blog.md) | P5 | 行为完整 | 博客整理 | 无 | [P5_revclz_2026_blog_题解.md](P5_revclz_2026_blog/P5_revclz_2026_blog_题解.md) |
 | [P5_swc_2021_blog](P5_swc_2021_blog/P5_swc_2021_blog.md) | P5 | 行为完整 | 博客整理 | 无 | 无 |
 | [P5_xe_2024_blog](supplemented/P5_xe_2024_blog/P5_xe_2024_blog.md) | P5 | 残题补全 | 博客整理 | 无 | [P5_xe_2024_blog_题解.md](supplemented/P5_xe_2024_blog/P5_xe_2024_blog_题解.md) |
 | [P6_L1_bds_2022](P6_L1_bds_2022/P6_L1_bds_2022.md) | P6 | 行为完整 | 课程题库 | [bds.ts](P6_L1_bds_2022/bds.ts) | [bds.class](P6_L1_bds_2022/bds.class) |
@@ -247,7 +259,7 @@ node tools/exercise-web/server.js
 
 ## 博客与题目转述（`*_blog`）
 
-本仓库共有 97 个博客与转述条目。63 个行为完整的条目放在根目录，34 个补齐必要条件的条目作为[残题补全](supplemented/README.md)练习存放于 `supplemented/`。补全题的新增规则集中列在“补充条件”中。各题的来源与校勘记录保存在同目录的隐藏文件 `.exercise.json`。
+本仓库共有 109 个博客与转述条目。75 个行为完整的条目放在根目录，34 个补齐必要条件的条目作为[残题补全](supplemented/README.md)练习存放于 `supplemented/`。补全题的新增规则集中列在“补充条件”中。各题的来源与校勘记录保存在同目录的隐藏文件 `.exercise.json`。
 
 - 目录命名：加指令题 `P?_<指令名>_<年份>_blog`；非加指令题 `P?_<内容概述>_<年份>_blog`；年份无法确定的省略。保留 `Pre` 和来源未分清的 `P5-P6` 阶段，不强行改为单一阶段。
 - 博客及题目转述条目以题面和题解供 CPU 设计练习，未附课程组 TS 脚本或 `.class` 文件。
@@ -258,4 +270,4 @@ node tools/exercise-web/server.js
 - `P7_lww_2024_blog` 是原博主自行提出的变体，**不是2024年考题记录**；现作为残题补全练习保存，其自拟身份继续保留。
 - 管理页面可按阶段、课程题库、博客与转述或残题补全筛选，支持查看、编辑和管理题解附件。编辑状态可在根目录与 `supplemented/` 之间移动整题，脚本字段可留空。
 - P6 的 2022 年原创题（`bds`、`bezal`、`jap`、`shl`）已按课程题库收录，与同名的博客整理条目并存；编码和语义以原创题面与 `.class` 为准，博客条目保留原有出处与补全记录。
-- 2026 年题目转述包括 P5 的 `lwdr`，以及 P6 的 `mrb`、`bel` 和 `lnb`。指令语义均已确认，`lwdr` 的 opcode 为 `011011`。
+- 2026 年收录了 redproblemdog 博客中的 P2 至 P5 共 12 道题，以及此前确认的 P5 `lwdr` 和 P6 `mrb`、`bel`、`lnb`。P6 三题的博客对照记录见各题来源元数据。[2026 年上机题博客](https://www.cnblogs.com/rpdg-bz/p/23514767)

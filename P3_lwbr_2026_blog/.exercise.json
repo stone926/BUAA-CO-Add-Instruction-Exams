@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P3",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t3-1",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "用户确认采用博客 P3 T3 译码截图中的 Op0 与 Funct = 0x30（Logisim 常量按十六进制显示），据此收录 opcode 000000 与 funct 110000。",
+      "按题库规范列出 rs、rt、rd 默认位域；第 10..6 位保留为 x，省略未记录的汇编格式。",
+      "用户确认按两寄存器旧值之和读整字，读零则跳到旧 GPR[rd] 且无写回，否则写回整字并顺序执行；字地址和实际跳转目标遵循 P3 对齐与范围约定。"
+    ],
+    "solution": [
+      "题解和样例为本题库编写，覆盖整字为零、仅最高位非零、寄存器别名、32 位加法回绕和零寄存器。"
+    ]
+  }
+}

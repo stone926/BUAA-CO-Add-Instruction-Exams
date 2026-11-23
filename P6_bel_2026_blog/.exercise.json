@@ -6,14 +6,15 @@
     "project": "P6",
     "year": "2026",
     "type": "题目转述",
-    "author": null,
-    "url": null,
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t2-4",
     "problemId": null,
     "pieId": null
   },
   "editorial": {
     "statement": [
-      "# P6_bel_2026_blog\n\n> 项目：P6 ｜ 指令：bel ｜ 年份：2026 ｜ 类型：题目转述\n\n本题根据用户提供的 2026 年 P6 回忆整理；没有提供博客作者、博客地址或官方题号。\n",
+      "题面根据用户提供的 2026 年 P6 回忆整理，后补 redproblemdog 的博客转述为对照来源。用户决定保留已经确认的 BEL 规格。",
+      "博客未明确比较限于同位置的字节，将链接写回放在唯一性判断之前，且分支式未明确 PC 所处时点及偏移单位。题面沿用同位置唯一匹配、条件链接及以本指令 PC+4 为基址的 16 位有符号字偏移。博客和题面都在失败时作废延迟槽。",
       "## 课程语义与行为\n\n汇编格式为 bel rs, rt, label。比较执行本指令时 GPR[rs] 与 GPR[rt] 的四个同位置字节，字节 0 为低 8 位。恰有一对相等时，取匹配字节低 5 位为动态目的寄存器并写入本指令 PC+8，转移到 label 并执行延迟槽；零对或多对相等时不链接，作废延迟槽并顺序继续。动态目的为 GPR0 时写入无效但 taken 与延迟槽语义不变。\n",
       "## 编码与资料边界\n\n使用标准 16 位 PC 相对分支 offset 字段；opcode 未提供，保留为未知。I 处 PC 指向 BEL，I+1 为延迟槽；目标为 PC+4+sign_extend(offset||00)，其中 PC+4 是分支后的地址。\n"
     ],

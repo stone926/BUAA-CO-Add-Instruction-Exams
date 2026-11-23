@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P5",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t1-3",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "博客以不确定语气回忆助记符 revclz，用户确认按此名称收录。I 型两种模式由 imm 最低位选择，分别使用 GPR[rs]、GPR[rt] 的旧值，均以 rt 为目的。",
+      "博客未给 opcode 和原始汇编格式。位域按 I 型默认位置表示，汇编格式省略。"
+    ],
+    "solution": [
+      "示例覆盖高位非零的立即数、前导零计数的全零与最高位为 1 的边界，以及 rs 和 rt 编号相同时读取旧值。"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P3",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t1-1",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "博客以 P3 T1 记录 32 位汉明距离的行为，并说明是 R 型指令。用户确认用 hdist 作为题库助记符。",
+      "按题库规范列出 rs、rt、rd 默认位域。原 opcode、funct、第 10..6 位和汇编格式没有记录，未知位保留为 x，省略格式章。"
+    ],
+    "solution": [
+      "题解和样例为本题库编写，覆盖计数 0 和 32、最高位不同、目的与源重合及零寄存器。"
+    ]
+  }
+}

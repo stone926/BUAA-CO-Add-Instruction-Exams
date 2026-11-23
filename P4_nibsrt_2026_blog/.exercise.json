@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P4",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t1-2",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "按归档约定标示 rs、rt、rd 位域。回忆未给出 opcode、funct、其余位的取值或官方汇编格式。",
+      "回忆明确对指令字段 rt 计数。示意计数函数的循环范围与五位字段宽度不一致，整理时按实际字段的五位计数。半字节按用户确认的无符号规则比较。"
+    ],
+    "solution": [
+      "题面实例与题解中的组合排序网络为本次编写。"
+    ]
+  }
+}

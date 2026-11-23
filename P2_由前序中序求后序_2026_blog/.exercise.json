@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P2",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t2",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "输入顺序、空树无输出和逐行输出均依据 T2 参考 C 程序。结点标识应互异且两序列应对应同一棵树，使中序根位置的查找与划分成立。参考 C 的两个输入数组各有 205 个元素，源码未给出正式题面规模上限。",
+      "样例为整理时构造。样例输入每行一值，可直接用于 MARS 的整数读入系统调用。"
+    ],
+    "solution": [
+      "区间的起点和长度用于表达同一棵子树的两个遍历片段。题意以参考 C 的递归和输出为依据。"
+    ]
+  }
+}

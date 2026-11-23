@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "blog",
+    "provenance": "recollection",
+    "project": "P5",
+    "year": "2026",
+    "type": "博客整理",
+    "author": "redproblemdog",
+    "url": "https://www.cnblogs.com/rpdg-bz/p/23514767#t2-3",
+    "problemId": null,
+    "pieId": null
+  },
+  "editorial": {
+    "statement": [
+      "博客将指令描述为 bge 加链接，目标公式直接把符号扩展后的 imm16 加到本指令 PC+4，没有写出左移两位。用户确认比较及跳转按 bge 解释，因此采用有符号大于等于比较、以 PC+4 为基址的 16 位有符号字偏移，两种路径均执行延迟槽。",
+      "仅在比较条件成立时将本指令 PC+8 写入 GPR[31]。博客未给 opcode 和原始汇编格式。"
+    ],
+    "solution": [
+      "示例覆盖相等时链接、负偏移、可区分有符号和无符号比较的输入，以及延迟槽读取链接值或原值。"
+    ]
+  }
+}
